@@ -13,9 +13,6 @@
 
 <br/><br/>
 
-<a href="https://github.com/Shruthi-SBM">
-<img src="https://komarev.com/ghpvc/?username=Shruthi-SBM&label=PROFILE+VIEWS&color=DC2626&style=for-the-badge"/>
-</a>
 
 </div>
 
