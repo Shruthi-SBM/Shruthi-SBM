@@ -18,7 +18,7 @@
 
 ---
 
-## 🖤 ABOUT ME
+## ⚡ ABOUT ME
 
 <img align="right" width="260" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
@@ -69,7 +69,7 @@ Hello! I'm **Shruthi**, an Information Science and Engineering undergraduate pas
 
 ---
 
-## 🚀 FEATURED PROJECTS
+## ⚡ FEATURED PROJECTS
 
 <div align="center">
 
@@ -132,7 +132,7 @@ An AI-powered smart traffic management platform designed to improve traffic flow
 
 ---
 
-## 🏆 ACHIEVEMENTS & RECOGNITION
+## ⚡ ACHIEVEMENTS & RECOGNITION
 
 <img align="right" width="180" src="https://media.giphy.com/media/26u4lOMA8JKSnL9Uk/giphy.gif"/>
 
@@ -146,7 +146,7 @@ An AI-powered smart traffic management platform designed to improve traffic flow
 
 ---
 
-## 👩🏻‍💼 LEADERSHIP & EXPERIENCE
+## ⚡ LEADERSHIP & EXPERIENCE
 
 **Operations Head – Innovative Student Developer Community (ISDC)**
 
@@ -165,7 +165,7 @@ An AI-powered smart traffic management platform designed to improve traffic flow
 
 ---
 
-## 🎯 BEYOND TECHNOLOGY
+## ⚡ BEYOND TECHNOLOGY
 
 <div align="center">
 
@@ -198,7 +198,7 @@ I believe creativity goes beyond technology. My interests in classical dance, Ya
 
 <br/><br/>
 
-### 💬 "Turning curiosity into code and ideas into impact."
+###  "Turning curiosity into code and ideas into impact."
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3500&pause=1200&color=DC2626&center=true&vCenter=true&width=550&lines=Thanks+for+visiting+my+profile!;Let's+connect+and+build+something+great." />
 
