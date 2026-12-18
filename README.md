@@ -1,147 +1,205 @@
-\<div align="center">
+&#x20;\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:090909,50:250707,100:650000&height=180&section=header&text=SHRUTHI%20BHAT&fontSize=45&fontColor=ffffff&fontAlignY=45&desc=FULL-STACK%20DEVELOPER%20%7C%20ISE%20UNDERGRADUATE&descSize=14&descAlignY=70&descColor=dddddd](https://capsule-render.vercel.app/api?type=rect\&color=0:090909,50:250707,100:650000\&height=180\&section=header\&text=SHRUTHI%20BHAT\&fontSize=45\&fontColor=ffffff\&fontAlignY=45\&desc=FULL-STACK%20DEVELOPER%20%7C%20ISE%20UNDERGRADUATE\&descSize=14\&descAlignY=70\&descColor=dddddd)" width="100%" />
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050505,40:240000,100:850000&text=SHRUTHI&fontSize=72&fontColor=ffffff&fontAlignY=42&fontFamily=Orbitron&desc=CODE%20%7C%20CREATE%20%7C%20INNOVATE&descSize=17&descAlignY=62&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=220\&color=0:050505,40:240000,100:850000\&text=SHRUTHI\&fontSize=72\&fontColor=ffffff\&fontAlignY=42\&fontFamily=Orbitron\&desc=CODE%20%7C%20CREATE%20%7C%20INNOVATE\&descSize=17\&descAlignY=62\&animation=fadeIn)" />
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1200&color=DC2626&center=true&vCenter=true&width=650&lines=Building+Digital+Experiences;Full-Stack+Development;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Solutions](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=19\&duration=3000\&pause=1200\&color=DC2626\&center=true\&vCenter=true\&width=650\&lines=Building+Digital+Experiences;Full-Stack+Development;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Solutions)" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=19&duration=2500&pause=1000&color=F04444&center=true&vCenter=true&width=700&height=55&lines=Hello%2C+World!+I](https://readme-typing-svg.demolab.com?font=Orbitron\&weight=500\&size=19\&duration=2500\&pause=1000\&color=F04444\&center=true\&vCenter=true\&width=700\&height=55\&lines=Hello%2C+World!+I)'m+Shruthi.;Full-Stack+Developer;Creative+Problem+Solver;Exploring+AI+%26+Emerging+Tech;Always+Building+Something+New." />
 
-\<a href="[https://github.com/Shruthi-SBM](https://github.com/Shruthi-SBM)">GitHub\</a> •
-\<a href="[https://www.linkedin.com/in/shruthi-bhat-0636b8292](https://www.linkedin.com/in/shruthi-bhat-0636b8292)">LinkedIn\</a> •
-\<a href="mailto\:shruthibhatmsb\@gmail.com">Email\</a>
+\<br/>
+
+\<img src="[https://komarev.com/ghpvc/?username=Shruthi-SBM&style=for-the-badge&color=650000&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Shruthi-SBM\&style=for-the-badge\&color=650000\&label=PROFILE+VIEWS)" />
+
+\<br/>\<br/>
+
+\<a href="[https://github.com/Shruthi-SBM](https://github.com/Shruthi-SBM)"> \<img src="[https://img.shields.io/badge/GITHUB-0D0D0D?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-0D0D0D?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="[https://www.linkedin.com/in/shruthi-bhat-0636b8292](https://www.linkedin.com/in/shruthi-bhat-0636b8292)"> \<img src="[https://img.shields.io/badge/LINKEDIN-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=0A66C2](https://img.shields.io/badge/LINKEDIN-0D0D0D?style=for-the-badge\&logo=linkedin\&logoColor=0A66C2)" /> \</a> \<a href="mailto\:shruthibhatmsb\@gmail.com"> \<img src="[https://img.shields.io/badge/CONTACT-0D0D0D?style=for-the-badge&logo=gmail&logoColor=EA4335](https://img.shields.io/badge/CONTACT-0D0D0D?style=for-the-badge\&logo=gmail\&logoColor=EA4335)" /> \</a>
 
 \</div>
 
 ---
 
-## ABOUT ME
+\<div align="center">
 
-Information Science and Engineering undergraduate at Sahyadri College of Engineering and Management, interested in full-stack development and AI-based applications.
+### `01 / THE DEVELOPER`
 
-I enjoy developing practical software solutions, exploring emerging technologies and continuously improving my technical skills.
+\</div>
 
-- **Education:** B.E. in Information Science and Engineering (2023–2027)
-- **CGPA:** 9.02
-- **Leadership:** Operations Head, Innovative Student Developer Community (ISDC)
-- **Interests:** Full-Stack Development, Artificial Intelligence and Software Engineering
+```js
+const shruthi = {
+    education: "Information Science & Engineering",
+    college: "Sahyadri College of Engineering",
+    interests: [
+        "Full-Stack Development",
+        "Artificial Intelligence",
+        "Software Engineering"
+    ],
+    currentlyLearning: ["Next.js", "Backend Development"],
+    leadership: "Operations Head @ ISDC",
+    mindset: "Learn. Build. Improve. Repeat."
+};
 
----
-
-## TECHNICAL SKILLS
-
-### Programming Languages
-
-\<p> \<img src="[https://skillicons.dev/icons?i=c,cpp,java,js,python&theme=dark](https://skillicons.dev/icons?i=c,cpp,java,js,python\&theme=dark)" /> \</p>
-
-### Frontend & Backend
-
-\<p> \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express&theme=dark](https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express\&theme=dark)" /> \</p>
-
-### Databases
-
-\<p> \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,postgres&theme=dark](https://skillicons.dev/icons?i=mysql,mongodb,postgres\&theme=dark)" /> \</p>
-
-### Tools & Platforms
-
-\<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,aws&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,aws\&theme=dark)" /> \</p>
+console.log("Turning ideas into reality.");
+```
 
 ---
 
-## LEADERSHIP & MEMBERSHIP
+\<div align="center">
 
-**Operations Head | Innovative Student Developer Community (ISDC)**
+### `02 / MY TECH UNIVERSE`
 
-*2024 – 2026*
+*Tools I use to bring ideas to life.*
 
-- Coordinated technical events, workshops and student activities.
-- Managed operational activities and team coordination.
-- Contributed to student engagement and technical initiatives.
+\<br/>
 
-**Active Member | IEEE**
+**LANGUAGES**
 
-*2024 – Present*
+\<img src="[https://skillicons.dev/icons?i=c,cpp,java,js,python&theme=dark&perline=5](https://skillicons.dev/icons?i=c,cpp,java,js,python\&theme=dark\&perline=5)" />
 
-- Participated in professional and technical activities.
-- Volunteered for IEEE and other technical events.
+\<br/>\<br/>
+
+**FRONTEND & BACKEND**
+
+\<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express&theme=dark&perline=6](https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express\&theme=dark\&perline=6)" />
+
+\<br/>\<br/>
+
+**DATABASES**
+
+\<img src="[https://skillicons.dev/icons?i=mysql,mongodb,postgres&theme=dark&perline=3](https://skillicons.dev/icons?i=mysql,mongodb,postgres\&theme=dark\&perline=3)" />
+
+\<br/>\<br/>
+
+**DEVELOPER TOOLS**
+
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,aws&theme=dark&perline=4](https://skillicons.dev/icons?i=git,github,vscode,aws\&theme=dark\&perline=4)" />
+
+\</div>
 
 ---
 
-## FEATURED PROJECTS
+\<div align="center">
 
-### 01. Anganwadi Management System
+### `03 / THINGS I'VE BUILT`
 
-**React.js | Node.js | Express.js | MySQL**
+*Not just code. Solutions to real-world problems.*
 
-A full-stack web application designed to simplify the management of Anganwadi centres and beneficiary information.
+\</div>
 
-- Managed beneficiary records, health and nutrition information.
-- Designed databases and implemented CRUD operations.
-- Developed backend APIs for efficient data management.
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-### 02. SecurePay
+\<h3 align="center">01. Anganwadi Management System\</h3>
 
-**Python | Flask | PostgreSQL | RSA | JWT**
+\<div align="center">
+\<img src="[https://img.shields.io/badge/FULL--STACK-450000?style=flat-square](https://img.shields.io/badge/FULL--STACK-450000?style=flat-square)"/>
+\</div>
+
+A management platform for handling beneficiary records, health, nutrition and centre information.
+
+**Built with**
+
+`React` `Node.js` `Express` `MySQL`
+
+\</td>
+\<td width="50%" valign="top">
+
+\<h3 align="center">02. SecurePay\</h3>
+
+\<div align="center">
+\<img src="[https://img.shields.io/badge/CYBERSECURITY-450000?style=flat-square](https://img.shields.io/badge/CYBERSECURITY-450000?style=flat-square)"/>
+\</div>
 
 A secure UPI receipt verification platform designed to identify fraudulent payment screenshots.
 
-- Implemented QR-based receipt validation.
-- Developed transaction verification APIs.
-- Integrated GST invoice generation.
+**Built with**
 
-### 03. AdaptiveFlow
+`Python` `Flask` `PostgreSQL` `RSA` `JWT`
 
-**Next.js | React | TypeScript | FastAPI | YOLOv8**
+\</td>
+\</tr>
+\<tr>
+\<td colspan="2" valign="top">
 
-An AI-powered smart traffic management platform for intelligent traffic monitoring and emergency vehicle prioritization.
+\<h3 align="center">03. AdaptiveFlow\</h3>
 
-- Implemented real-time vehicle detection.
-- Analysed traffic density using computer vision.
-- Designed adaptive traffic signal optimization.
-- Incorporated emergency vehicle prioritization.
+\<div align="center">
+\<img src="[https://img.shields.io/badge/AI%20%26%20COMPUTER%20VISION-650000?style=flat-square](https://img.shields.io/badge/AI%20%26%20COMPUTER%20VISION-650000?style=flat-square)"/>
+\</div>
 
----
-
-## ACHIEVEMENTS & RECOGNITION
-
-- Secured **3rd place at the department level** and **4th place at the college level** in TechVision 2026.
-- Earned **Elite certification** in Introduction to Large Language Models from NPTEL, IIT Madras.
-- Participated in Manoeuvre, Techkriti (IIT Kanpur), presenting a pick-and-place automation robot.
-- Received the **Kalarathna Award** for excellence in Yakshagana and Bharatanatyam.
-
----
-
-## GITHUB STATISTICS
+An AI-powered traffic management platform featuring real-time vehicle detection, traffic density analysis, adaptive signal optimization and emergency vehicle prioritization.
 
 \<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Shruthi-SBM&show_icons=true&hide_border=true&bg_color=0D1117&title_color=DC2626&icon_color=DC2626&text_color=FFFFFF&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Shruthi-SBM\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=DC2626\&icon_color=DC2626\&text_color=FFFFFF\&rank_icon=github)" />
+`Next.js` `React` `TypeScript` `FastAPI` `YOLOv8`
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Shruthi-SBM&layout=compact&hide_border=true&bg_color=0D1117&title_color=DC2626&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=Shruthi-SBM\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=DC2626\&text_color=FFFFFF)" />
+\</div>
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+\<div align="center">
+
+### `04 / GITHUB ACTIVITY`
+
+*Every contribution is a step forward.*
+
+\<br/>
+
+\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Shruthi-SBM&bg_color=0D1117&color=FFFFFF&line=DC2626&point=FF5555&area=true&hide_border=true&custom_title=Contribution%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=Shruthi-SBM\&bg_color=0D1117\&color=FFFFFF\&line=DC2626\&point=FF5555\&area=true\&hide_border=true\&custom_title=Contribution%20Activity)" />
 
 \<br/>\<br/>
 
-\<img width="70%" src="[https://streak-stats.demolab.com?user=Shruthi-SBM&theme=dark&hide_border=true&background=0D1117&ring=DC2626&fire=DC2626&currStreakLabel=DC2626](https://streak-stats.demolab.com?user=Shruthi-SBM\&theme=dark\&hide_border=true\&background=0D1117\&ring=DC2626\&fire=DC2626\&currStreakLabel=DC2626)" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Shruthi-SBM&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF5555&icon_color=DC2626&text_color=FFFFFF&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Shruthi-SBM\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=FF5555\&icon_color=DC2626\&text_color=FFFFFF\&rank_icon=github)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Shruthi-SBM&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF5555&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=Shruthi-SBM\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=FF5555\&text_color=FFFFFF)" />
+
+\<br/>\<br/>
+
+\<img width="70%" src="[https://streak-stats.demolab.com?user=Shruthi-SBM&theme=dark&hide_border=true&background=0D1117&ring=DC2626&fire=FF5555&currStreakLabel=FF5555](https://streak-stats.demolab.com?user=Shruthi-SBM\&theme=dark\&hide_border=true\&background=0D1117\&ring=DC2626\&fire=FF5555\&currStreakLabel=FF5555)" />
 
 \</div>
 
 ---
 
-## CONNECT WITH ME
-
 \<div align="center">
 
-\<a href="[https://www.linkedin.com/in/shruthi-bhat-0636b8292](https://www.linkedin.com/in/shruthi-bhat-0636b8292)">
-\<img src="[https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2](https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge\&logo=linkedin\&logoColor=0A66C2)" />
-\</a>
-\<a href="mailto\:shruthibhatmsb\@gmail.com">
-\<img src="[https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335](https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge\&logo=gmail\&logoColor=EA4335)" />
-\</a>
-\<a href="[https://github.com/Shruthi-SBM](https://github.com/Shruthi-SBM)">
-\<img src="[https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF](https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge\&logo=github\&logoColor=FFFFFF)" />
-\</a>
+### `05 / BEYOND THE CODE`
 
-\<br/>\<br/>
+| Recognition            | Achievement                     |
+| :--------------------- | :------------------------------ |
+| TechVision 2026        | 3rd Department / 4th College    |
+| NPTEL – IIT Madras     | Elite Certification in LLMs     |
+| Techkriti – IIT Kanpur | Pick-and-place automation robot |
+| Kalarathna Award       | Yakshagana & Bharatanatyam      |
 
-**Open to learning, collaboration and new opportunities.**
+\<br/>
+
+**Operations Head — ISDC**
+
+**Active Member — IEEE**
 
 \</div>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090909,50:350000,100:8B0000&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:090909,50:350000,100:8B0000\&height=100\&section=footer)" width="100%" />
+---
+
+\<div align="center">
+
+### `06 / LET'S CONNECT`
+
+*Good ideas become better when people build together.*
+
+\<br/>
+
+\<a href="[https://github.com/Shruthi-SBM](https://github.com/Shruthi-SBM)"> \<img src="[https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-111111?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://www.linkedin.com/in/shruthi-bhat-0636b8292](https://www.linkedin.com/in/shruthi-bhat-0636b8292)"> \<img src="[https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=0A66C2](https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge\&logo=linkedin\&logoColor=0A66C2)"/> \</a> \<a href="mailto\:shruthibhatmsb\@gmail.com"> \<img src="[https://img.shields.io/badge/EMAIL-111111?style=for-the-badge&logo=gmail&logoColor=EA4335](https://img.shields.io/badge/EMAIL-111111?style=for-the-badge\&logo=gmail\&logoColor=EA4335)"/> \</a>
+
+\<br/>\<br/>
+
+\<img src="[https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=16&duration=3000&pause=1000&color=DC2626&center=true&vCenter=true&width=500&height=35&lines=Thanks+for+visiting+my+profile!;See+you+in+the+next+commit](https://readme-typing-svg.demolab.com?font=Orbitron\&weight=500\&size=16\&duration=3000\&pause=1000\&color=DC2626\&center=true\&vCenter=true\&width=500\&height=35\&lines=Thanks+for+visiting+my+profile!;See+you+in+the+next+commit)." />
+
+\<br/>
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:850000,60:240000,100:050505&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:850000,60:240000,100:050505\&height=130\&section=footer)" />
+
+\</div>
