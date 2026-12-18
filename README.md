@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,40:450000,100:DC2626&height=220&section=header&text=SHRUTHI%20BHAT&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20ISE%20UNDERGRADUATE&descSize=15&descAlignY=58&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=DC2626&center=true&vCenter=true&width=700&lines=Building+Ideas+Into+Reality;Full-Stack+Developer;Exploring+AI+%26+Emerging+Technologies;Turning+Problems+Into+Solutions;Always+Learning.+Always+Building." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=DC2626&center=true&vCenter=true&width=700&lines=Building+Ideas+Into+Reality;Full-Stack+Developer;Turning+Problems+Into+Solutions;Always+Learning.+Always+Building." />
 
 <br/>
 
