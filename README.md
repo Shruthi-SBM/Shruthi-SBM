@@ -1,7 +1,10 @@
 
-<!-- ====================================================== -->
+<!-- ========================================================= -->
 <!-- SHRUTHI | OCEAN NEON FUTURISTIC GITHUB PROFILE -->
-<!-- ====================================================== -->
+<!-- Theme: Deep Navy | Electric Cyan | Turquoise -->
+<!-- ========================================================= -->
+
+<!-- ================= HEADER ================= -->
 
 <div align="center">
 
@@ -29,6 +32,8 @@
 
 ---
 
+<!-- ================= SYSTEM INITIALIZED ================= -->
+
 <div align="center">
 
 ## ◈ SYSTEM INITIALIZED ◈
@@ -51,7 +56,7 @@
 
 <table>
 <tr>
-<td width="68%" valign="top">
+<td width="65%" valign="top">
 
 ### Hey there! I'm Shruthi 👋
 
@@ -76,17 +81,25 @@ I love combining creativity, logic and technology to develop practical software 
 
 </td>
 
-<td width="32%" align="center" valign="middle">
+<td width="35%" align="center" valign="middle">
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,python,js,nodejs,mongodb&theme=dark&perline=2"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/STATUS-ALWAYS_LEARNING-00D9FF?style=for-the-badge&labelColor=061A2B"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=1800&pause=700&color=00D9FF&center=true&vCenter=true&width=280&height=110&lines=THINK+CREATIVELY;BUILD+BOLDLY;LEARN+ENDLESSLY"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/MINDSET-KEEP_BUILDING-00A6A6?style=for-the-badge&labelColor=061A2B"/>
+<img src="https://img.shields.io/badge/ROLE-ENGINEERING_STUDENT-00D9FF?style=for-the-badge&labelColor=061A2B"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/COMMUNITY-ISDC-00A6A6?style=for-the-badge&labelColor=061A2B"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/MINDSET-NEVER_STOP_LEARNING-087EAD?style=for-the-badge&labelColor=061A2B"/>
+
+<br/><br/>
+
+**CREATIVITY × TECHNOLOGY**
 
 </td>
 </tr>
@@ -94,7 +107,7 @@ I love combining creativity, logic and technology to develop practical software 
 
 ---
 
-<!-- ================= TECH STACK ================= -->
+<!-- ================= TECHNICAL ARSENAL ================= -->
 
 <div align="center">
 
@@ -108,35 +121,35 @@ I love combining creativity, logic and technology to develop practical software 
 
 <table>
 <tr>
-<td align="center">
+<td align="center" width="20%">
 
 <img src="https://skillicons.dev/icons?i=c&theme=dark"/>
 
 **C**
 
 </td>
-<td align="center">
+<td align="center" width="20%">
 
 <img src="https://skillicons.dev/icons?i=cpp&theme=dark"/>
 
 **C++**
 
 </td>
-<td align="center">
+<td align="center" width="20%">
 
 <img src="https://skillicons.dev/icons?i=java&theme=dark"/>
 
 **Java**
 
 </td>
-<td align="center">
+<td align="center" width="20%">
 
 <img src="https://skillicons.dev/icons?i=python&theme=dark"/>
 
 **Python**
 
 </td>
-<td align="center">
+<td align="center" width="20%">
 
 <img src="https://skillicons.dev/icons?i=js&theme=dark"/>
 
@@ -150,28 +163,28 @@ I love combining creativity, logic and technology to develop practical software 
 
 <table>
 <tr>
-<td align="center">
+<td align="center" width="25%">
 
 <img src="https://skillicons.dev/icons?i=html&theme=dark"/>
 
 **HTML5**
 
 </td>
-<td align="center">
+<td align="center" width="25%">
 
 <img src="https://skillicons.dev/icons?i=css&theme=dark"/>
 
 **CSS3**
 
 </td>
-<td align="center">
+<td align="center" width="25%">
 
 <img src="https://skillicons.dev/icons?i=react&theme=dark"/>
 
 **React.js**
 
 </td>
-<td align="center">
+<td align="center" width="25%">
 
 <img src="https://skillicons.dev/icons?i=nextjs&theme=dark"/>
 
@@ -185,28 +198,28 @@ I love combining creativity, logic and technology to develop practical software 
 
 <table>
 <tr>
-<td align="center">
+<td align="center" width="25%">
 
 <img src="https://skillicons.dev/icons?i=nodejs&theme=dark"/>
 
 **Node.js**
 
 </td>
-<td align="center">
+<td align="center" width="25%">
 
 <img src="https://skillicons.dev/icons?i=express&theme=dark"/>
 
 **Express.js**
 
 </td>
-<td align="center">
+<td align="center" width="25%">
 
 <img src="https://skillicons.dev/icons?i=mongodb&theme=dark"/>
 
 **MongoDB**
 
 </td>
-<td align="center">
+<td align="center" width="25%">
 
 <img src="https://skillicons.dev/icons?i=mysql&theme=dark"/>
 
@@ -216,17 +229,23 @@ I love combining creativity, logic and technology to develop practical software 
 </tr>
 </table>
 
-### ◈ DEVELOPMENT TOOLS
+### ◈ TOOLS & PLATFORMS
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,aws,jupyter&theme=dark&perline=5"/>
 
+<br/>
+
+<img src="https://img.shields.io/badge/GIT-087EAD?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-061A2B?style=for-the-badge&logo=github&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/VS_CODE-087EAD?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+
 </div>
 
 ---
 
-<!-- ================= PROJECTS ================= -->
+<!-- ================= PROJECT LAB ================= -->
 
 <div align="center">
 
@@ -238,6 +257,7 @@ I love combining creativity, logic and technology to develop practical software 
 
 <table>
 <tr>
+
 <td width="50%" valign="top">
 
 <div align="center">
@@ -250,15 +270,16 @@ I love combining creativity, logic and technology to develop practical software 
 
 </div>
 
-A full-stack application designed to manage:
+A full-stack application designed to manage beneficiary records, health, nutrition and Anganwadi centre information.
 
-- Beneficiary records
+**KEY FEATURES**
+
+- Beneficiary record management
 - Health and nutrition information
-- Anganwadi centre details
-- Database management
-- CRUD operations
+- Centre information management
+- Database operations and CRUD
 
-**TECH STACK**
+**TECHNOLOGIES**
 
 `React` `Node.js` `Express.js` `MySQL`
 
@@ -278,13 +299,15 @@ A full-stack application designed to manage:
 
 Smart Employee Leave Management System.
 
+**KEY FEATURES**
+
 - Employee leave applications
 - Admin approval workflows
 - Role-based access control
 - Secure JWT authentication
 - Leave tracking dashboards
 
-**TECH STACK**
+**TECHNOLOGIES**
 
 `Next.js` `React` `MongoDB` `JWT`
 
@@ -292,6 +315,7 @@ Smart Employee Leave Management System.
 </tr>
 
 <tr>
+
 <td width="50%" valign="top">
 
 <div align="center">
@@ -306,12 +330,14 @@ Smart Employee Leave Management System.
 
 Secure UPI receipt verification platform.
 
+**KEY FEATURES**
+
 - Fraudulent payment screenshot detection
 - QR-based validation
 - GST invoice generation
 - Transaction verification APIs
 
-**TECH STACK**
+**TECHNOLOGIES**
 
 `Python` `Flask` `PostgreSQL` `RSA` `JWT`
 
@@ -331,12 +357,14 @@ Secure UPI receipt verification platform.
 
 AI-powered smart traffic management platform.
 
+**KEY FEATURES**
+
 - Real-time vehicle detection
 - Traffic density analysis
 - Adaptive signal optimization
 - Emergency vehicle prioritization
 
-**TECH STACK**
+**TECHNOLOGIES**
 
 `Next.js` `React` `TypeScript` `FastAPI` `YOLOv8`
 
@@ -382,53 +410,89 @@ AI-powered smart traffic management platform.
 
 <table>
 <tr>
-<td align="center" width="50%">
+
+<td width="50%" align="center" valign="top">
+
+<br/>
 
 <img src="https://img.shields.io/badge/01-TECHVISION_2026-00D9FF?style=for-the-badge&labelColor=061A2B"/>
 
-### 3rd Place
+<br/><br/>
 
-Department Level
+### 🏆 3rd Place
 
-### 4th Place
+**Department Level**
 
-College Level
+<br/>
+
+### 🥇 4th Place
+
+**College Level**
+
+<br/><br/>
 
 </td>
 
-<td align="center" width="50%">
+<td width="50%" align="center" valign="top">
+
+<br/>
 
 <img src="https://img.shields.io/badge/02-NPTEL_IIT_MADRAS-00D9FF?style=for-the-badge&labelColor=061A2B"/>
 
-### ELITE CERTIFICATE
+<br/><br/>
 
-Introduction to Large Language Models
+### 🎓 ELITE CERTIFICATION
+
+**Introduction to Large Language Models**
+
+<br/>
+
+Awarded by NPTEL, IIT Madras.
+
+<br/><br/>
 
 </td>
+
 </tr>
 
 <tr>
-<td align="center">
+
+<td width="50%" align="center" valign="top">
+
+<br/>
 
 <img src="https://img.shields.io/badge/03-TECHKRITI-00A6A6?style=for-the-badge&labelColor=061A2B"/>
 
-### IIT KANPUR
+<br/><br/>
 
-Manoeuvre
+### 🤖 IIT KANPUR
+
+**Manoeuvre**
 
 Presented a Pick-and-Place Automation Robot.
 
+<br/><br/>
+
 </td>
 
-<td align="center">
+<td width="50%" align="center" valign="top">
+
+<br/>
 
 <img src="https://img.shields.io/badge/04-KALARATHNA-00A6A6?style=for-the-badge&labelColor=061A2B"/>
 
-### CULTURAL EXCELLENCE
+<br/><br/>
 
-Award for Yakshagana and Bharatanatyam.
+### 🌟 CULTURAL EXCELLENCE
+
+**Kalarathna Award**
+
+Recognition for Yakshagana and Bharatanatyam.
+
+<br/><br/>
 
 </td>
+
 </tr>
 </table>
 
@@ -440,35 +504,61 @@ Award for Yakshagana and Bharatanatyam.
 
 # 06 // LEADERSHIP & COMMUNITY
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:061A2B,50:087EAD,100:00A6A6&height=3"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2000&pause=600&color=00A6A6&center=true&vCenter=true&width=550&lines=Leading+with+purpose...;Collaborating+with+passion..."/>
 
 </div>
 
 <table>
 <tr>
-<td align="center" width="50%">
+
+<td width="50%" align="center" valign="top">
+
+<br/>
 
 <img src="https://img.shields.io/badge/ISDC-00D9FF?style=for-the-badge&labelColor=061A2B"/>
+
+<br/><br/>
 
 ### OPERATIONS HEAD
 
 **Innovative Student Developer Community**
 
+<br/>
+
 Coordinating technical events, workshops and student activities while leading the operations team.
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/LEADERSHIP-TEAM_COORDINATION-087EAD?style=flat-square"/>
+
+<br/><br/>
 
 </td>
 
-<td align="center" width="50%">
+<td width="50%" align="center" valign="top">
+
+<br/>
 
 <img src="https://img.shields.io/badge/IEEE-00A6A6?style=for-the-badge&labelColor=061A2B"/>
+
+<br/><br/>
 
 ### ACTIVE MEMBER
 
 **Institute of Electrical and Electronics Engineers**
 
+<br/>
+
 Participating in professional and technical community activities.
 
+<br/><br/>
+
+<img src="https://img.shields.io/badge/MEMBERSHIP-PROFESSIONAL_COMMUNITY-087EAD?style=flat-square"/>
+
+<br/><br/>
+
 </td>
+
 </tr>
 </table>
 
@@ -498,11 +588,13 @@ Mangaluru, Karnataka
 
 <img src="https://img.shields.io/badge/CGPA-8.99-061A2B?style=for-the-badge&labelColor=00D9FF"/>
 
+<br/><br/>
+
 </div>
 
 ---
 
-<!-- ================= BEYOND CODE ================= -->
+<!-- ================= BEYOND THE TERMINAL ================= -->
 
 <div align="center">
 
@@ -512,14 +604,47 @@ Mangaluru, Karnataka
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/BHARATANATYAM-061A2B?style=for-the-badge&labelColor=087EAD"/>
-<img src="https://img.shields.io/badge/YAKSHAGANA-061A2B?style=for-the-badge&labelColor=00A6A6"/>
+<table>
+<tr>
 
-<br/><br/>
+<td align="center" width="50%">
 
-<img src="https://img.shields.io/badge/SINGING-061A2B?style=for-the-badge&labelColor=087EAD"/>
-<img src="https://img.shields.io/badge/DRAWING-061A2B?style=for-the-badge&labelColor=00A6A6"/>
-<img src="https://img.shields.io/badge/READING-061A2B?style=for-the-badge&labelColor=087EAD"/>
+### 💃 BHARATANATYAM
+
+Classical Dance
+
+</td>
+
+<td align="center" width="50%">
+
+### 🎭 YAKSHAGANA
+
+Traditional Art Form
+
+</td>
+
+</tr>
+
+<tr>
+
+<td align="center" width="50%">
+
+### 🎵 SINGING
+
+Music & Creativity
+
+</td>
+
+<td align="center" width="50%">
+
+### 🎨 DRAWING & READING
+
+Art & Knowledge
+
+</td>
+
+</tr>
+</table>
 
 </div>
 
