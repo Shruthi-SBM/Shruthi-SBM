@@ -1,17 +1,17 @@
 
-<!-- ===================================================== -->
-<!-- SHRUTHI | OCEAN NEON FUTURISTIC GITHUB PROFILE -->
-<!-- ===================================================== -->
+<!-- ====================================================== -->
+<!-- SHRUTHI | OCEAN NEON FUTURISTIC DEVELOPER PROFILE -->
+<!-- ====================================================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:061A2B,35:087EAD,70:00A6A6,100:061A2B&height=250&section=header&text=SHRUTHI&fontSize=75&fontColor=E8FCFF&fontAlignY=38&desc=DEVELOPER%20%7C%20INNOVATOR%20%7C%20TECH%20ENTHUSIAST&descSize=14&descAlignY=58&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:061A2B,30:087EAD,65:00A6A6,100:061A2B&height=250&section=header&text=SHRUTHI&fontSize=75&fontColor=E8FCFF&fontAlignY=38&desc=DEVELOPER%20%7C%20INNOVATOR%20%7C%20CREATIVE%20THINKER&descSize=14&descAlignY=58&animation=fadeIn"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=1600&pause=500&color=00D9FF&center=true&vCenter=true&width=800&height=60&lines=HELLO%2C+WORLD!+I'M+SHRUTHI;FULL+STACK+DEVELOPER;AI+%26+MACHINE+LEARNING+ENTHUSIAST;BUILDING+THE+FUTURE+WITH+CODE;INNOVATE.+DEVELOP.+REPEAT."/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=1600&pause=500&color=00D9FF&center=true&vCenter=true&width=800&height=60&lines=HELLO%2C+WORLD!+I'M+SHRUTHI;FULL+STACK+DEVELOPER;AI+%26+MACHINE+LEARNING+ENTHUSIAST;BUILDING+THE+FUTURE+WITH+CODE;INNOVATE.+DEVELOP.+REPEAT."/>
 
-<br/>
+<br/><br/>
 
 <img src="https://img.shields.io/badge/ISE-2027-00D9FF?style=for-the-badge&labelColor=061A2B"/>
 <img src="https://img.shields.io/badge/CGPA-8.99-00A6A6?style=for-the-badge&labelColor=061A2B"/>
@@ -31,25 +31,27 @@
 
 <div align="center">
 
-# ◈ SYSTEM INITIALIZED ◈
+## ◈ SYSTEM INITIALIZED ◈
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2000&pause=600&color=00A6A6&center=true&vCenter=true&width=650&lines=Initializing+developer+profile...;Loading+skills+and+projects...;Exploring+new+technologies...;System+ready.+Let's+build+something!"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=1800&pause=500&color=00A6A6&center=true&vCenter=true&width=650&lines=Initializing+developer+profile...;Loading+skills+and+projects...;Exploring+new+technologies...;System+ready.+Let's+build+something!"/>
 
 </div>
 
 ---
 
+<!-- ================= ABOUT ME ================= -->
+
 <div align="center">
 
 # 01 // ABOUT ME
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:061A2B,50:087EAD,100:00A6A6&height=3"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:061A2B,50:087EAD,100:00A6A6&height=4"/>
 
 </div>
 
 <table>
 <tr>
-<td width="65%" valign="top">
+<td width="68%" valign="top">
 
 ### Hey there! I'm Shruthi 👋
 
@@ -61,25 +63,30 @@ I love combining creativity, logic and technology to develop practical software 
 
 - Full Stack Web Development
 - Artificial Intelligence & Machine Learning
-- Modern frontend architecture
-- Backend development and databases
-- Secure and scalable applications
+- Modern Frontend Architecture
+- Backend Development and Databases
+- Secure and Scalable Applications
 
 **Beyond technology:**
 
 - Operations Head at ISDC
 - Active IEEE Member
-- Bharatanatyam & Yakshagana artist
-- Creative thinker and lifelong learner
+- Bharatanatyam & Yakshagana Artist
+- Creative Thinker and Lifelong Learner
 
 </td>
-<td width="35%" align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shruthi-SBM&layout=donut&theme=transparent&hide_border=true&title_color=00D9FF&text_color=E8FCFF&bg_color=061A2B"/>
+<td width="32%" align="center" valign="middle">
 
-<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,python,js,nodejs,mongodb&theme=dark&perline=2"/>
+
+<br/><br/>
 
 <img src="https://img.shields.io/badge/STATUS-ALWAYS_LEARNING-00D9FF?style=for-the-badge&labelColor=061A2B"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/MINDSET-KEEP_BUILDING-00A6A6?style=for-the-badge&labelColor=061A2B"/>
 
 </td>
 </tr>
@@ -87,15 +94,17 @@ I love combining creativity, logic and technology to develop practical software 
 
 ---
 
+<!-- ================= TECH STACK ================= -->
+
 <div align="center">
 
-# 02 // TECH STACK
+# 02 // TECHNICAL ARSENAL
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=1800&pause=500&color=00D9FF&center=true&vCenter=true&width=600&lines=Loading+technical+arsenal...;Multiple+technologies.+One+vision."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=1800&pause=500&color=00D9FF&center=true&vCenter=true&width=600&lines=Loading+technical+arsenal...;Multiple+technologies.+One+vision.;Learning.+Building.+Innovating."/>
 
 </div>
 
-### ▸ PROGRAMMING LANGUAGES
+### ◈ PROGRAMMING LANGUAGES
 
 <table>
 <tr>
@@ -137,7 +146,7 @@ I love combining creativity, logic and technology to develop practical software 
 </tr>
 </table>
 
-### ▸ FRONTEND DEVELOPMENT
+### ◈ FRONTEND DEVELOPMENT
 
 <table>
 <tr>
@@ -159,7 +168,7 @@ I love combining creativity, logic and technology to develop practical software 
 
 <img src="https://skillicons.dev/icons?i=react&theme=dark"/>
 
-**React**
+**React.js**
 
 </td>
 <td align="center">
@@ -172,7 +181,7 @@ I love combining creativity, logic and technology to develop practical software 
 </tr>
 </table>
 
-### ▸ BACKEND & DATABASE
+### ◈ BACKEND & DATABASE
 
 <table>
 <tr>
@@ -207,7 +216,7 @@ I love combining creativity, logic and technology to develop practical software 
 </tr>
 </table>
 
-### ▸ TOOLS & PLATFORMS
+### ◈ DEVELOPMENT TOOLS
 
 <div align="center">
 
@@ -217,11 +226,13 @@ I love combining creativity, logic and technology to develop practical software 
 
 ---
 
+<!-- ================= PROJECTS ================= -->
+
 <div align="center">
 
 # 03 // PROJECT LAB
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=1800&pause=600&color=00D9FF&center=true&vCenter=true&width=650&lines=Accessing+project+database...;Innovation+in+every+application...;Building+solutions+for+real+problems."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=1800&pause=500&color=00D9FF&center=true&vCenter=true&width=650&lines=Accessing+project+database...;Innovation+in+every+application...;Building+solutions+for+real+problems."/>
 
 </div>
 
@@ -233,7 +244,7 @@ I love combining creativity, logic and technology to develop practical software 
 
 <img src="https://img.shields.io/badge/PROJECT_01-00D9FF?style=for-the-badge&labelColor=061A2B"/>
 
-### ◈ ANGanWADI MANAGEMENT
+### ◈ ANGANWADI MANAGEMENT
 
 <img src="https://img.shields.io/badge/FULL_STACK-087EAD?style=flat-square"/>
 
@@ -244,13 +255,15 @@ A full-stack application designed to manage:
 - Beneficiary records
 - Health and nutrition information
 - Anganwadi centre details
-- Database management and CRUD operations
+- Database management
+- CRUD operations
 
 **TECH STACK**
 
 `React` `Node.js` `Express.js` `MySQL`
 
 </td>
+
 <td width="50%" valign="top">
 
 <div align="center">
@@ -303,6 +316,7 @@ Secure UPI receipt verification platform.
 `Python` `Flask` `PostgreSQL` `RSA` `JWT`
 
 </td>
+
 <td width="50%" valign="top">
 
 <div align="center">
@@ -332,13 +346,15 @@ AI-powered smart traffic management platform.
 
 ---
 
+<!-- ================= GITHUB ANALYTICS ================= -->
+
 <div align="center">
 
 # 04 // GITHUB COMMAND CENTER
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=1800&pause=600&color=00D9FF&center=true&vCenter=true&width=600&lines=Analyzing+repository+activity...;Tracking+contributions...;Developer+statistics+loaded."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=1800&pause=500&color=00D9FF&center=true&vCenter=true&width=600&lines=Analyzing+repository+activity...;Tracking+contributions...;Developer+statistics+loaded."/>
 
-<br/>
+<br/><br/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Shruthi-SBM&show_icons=true&hide_border=true&bg_color=061A2B&title_color=00D9FF&icon_color=00A6A6&text_color=E8FCFF&ring_color=00D9FF&include_all_commits=true"/>
 
@@ -350,9 +366,15 @@ AI-powered smart traffic management platform.
 
 <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shruthi-SBM&bg_color=061A2B&color=E8FCFF&line=00D9FF&point=00A6A6&area=true&hide_border=true&custom_title=CONTRIBUTION%20MATRIX"/>
 
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=Shruthi-SBM&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1"/>
+
 </div>
 
 ---
+
+<!-- ================= ACHIEVEMENTS ================= -->
 
 <div align="center">
 
@@ -377,6 +399,7 @@ Department Level
 College Level
 
 </td>
+
 <td align="center" width="50%">
 
 <img src="https://img.shields.io/badge/02-NPTEL_IIT_MADRAS-00D9FF?style=for-the-badge&labelColor=061A2B"/>
@@ -400,6 +423,7 @@ Manoeuvre
 Presented a Pick-and-Place Automation Robot.
 
 </td>
+
 <td align="center">
 
 <img src="https://img.shields.io/badge/04-KALARATHNA-00A6A6?style=for-the-badge&labelColor=061A2B"/>
@@ -414,9 +438,13 @@ Award for Yakshagana and Bharatanatyam.
 
 ---
 
+<!-- ================= LEADERSHIP ================= -->
+
 <div align="center">
 
 # 06 // LEADERSHIP & COMMUNITY
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:061A2B,50:087EAD,100:00A6A6&height=3"/>
 
 </div>
 
@@ -428,18 +456,19 @@ Award for Yakshagana and Bharatanatyam.
 
 ### OPERATIONS HEAD
 
-Innovative Student Developer Community
+**Innovative Student Developer Community**
 
 Coordinating technical events, workshops and student activities while leading the operations team.
 
 </td>
+
 <td align="center" width="50%">
 
 <img src="https://img.shields.io/badge/IEEE-00A6A6?style=for-the-badge&labelColor=061A2B"/>
 
 ### ACTIVE MEMBER
 
-Institute of Electrical and Electronics Engineers
+**Institute of Electrical and Electronics Engineers**
 
 Participating in professional and technical community activities.
 
@@ -449,11 +478,13 @@ Participating in professional and technical community activities.
 
 ---
 
+<!-- ================= EDUCATION ================= -->
+
 <div align="center">
 
 # 07 // EDUCATION DATABASE
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2200&pause=600&color=00D9FF&center=true&vCenter=true&width=500&lines=Academic+profile+loaded...;Knowledge+is+the+real+power."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2200&pause=600&color=00D9FF&center=true&vCenter=true&width=500&lines;Academic+profile+loaded...;Knowledge+is+the+real+power."/>
 
 <br/>
 
@@ -472,6 +503,8 @@ Mangaluru, Karnataka
 </div>
 
 ---
+
+<!-- ================= BEYOND CODE ================= -->
 
 <div align="center">
 
@@ -494,30 +527,37 @@ Mangaluru, Karnataka
 
 ---
 
+<!-- ================= CONNECT ================= -->
+
 <div align="center">
 
 # 09 // ESTABLISH CONNECTION
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2000&pause=700&color=00D9FF&center=true&vCenter=true&width=650&lines=Have+an+interesting+idea%3F;Let's+collaborate+and+create!;Connect.+Innovate.+Build."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2000&pause=700&color=00D9FF&center=true&vCenter=true&width=650&lines;Have+an+interesting+idea%3F;Let's+collaborate+and+create!;Connect.+Innovate.+Build."/>
 
 <br/><br/>
 
 <a href="mailto:shruthibhatmsb@gmail.com">
+
 <img src="https://img.shields.io/badge/EMAIL-00D9FF?style=for-the-badge&logo=gmail&logoColor=061A2B"/>
+
 </a>
 
 <a href="https://github.com/Shruthi-SBM">
+
 <img src="https://img.shields.io/badge/GITHUB-00A6A6?style=for-the-badge&logo=github&logoColor=061A2B"/>
+
 </a>
 
 <br/><br/>
 
 **OPEN TO LEARNING · BUILDING · COLLABORATING**
 
-<br/>
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:061A2B,35:087EAD,70:00A6A6,100:061A2B&height=180&section=footer&text=KEEP%20BUILDING.&fontSize=35&fontColor=E8FCFF&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:061A2B,35:087EAD,70:00A6A6,100:061A2B&height=180&section=footer&text=KEEP%20BUILDING.&fontSize=35&fontColor=E8FCFF&animation=fadeIn"/>
 
 <sub>© 2026 SHRUTHI | ENGINEERED WITH CREATIVITY & CODE</sub>
 
 </div>
+
