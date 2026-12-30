@@ -46,17 +46,14 @@
 
 <!-- ================= ABOUT ME ================= -->
 
+
 <div align="center">
 
 # 01 // ABOUT ME
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:061A2B,50:087EAD,100:00A6A6&height=4"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2000&pause=500&color=00D9FF&center=true&vCenter=true&width=600&lines=Developer+by+passion;Creative+thinker+by+nature;Artist+by+heart"/>
 
 </div>
-
-<table>
-<tr>
-<td width="65%" valign="top">
 
 ### Hey there! I'm Shruthi 👋
 
@@ -65,12 +62,18 @@ An Information Science and Engineering undergraduate passionate about building m
 I love combining creativity, logic and technology to develop practical software solutions.
 
 **Currently exploring:**
-
 - Full Stack Web Development
 - Artificial Intelligence & Machine Learning
 - Modern Frontend Architecture
 - Backend Development and Databases
 - Secure and Scalable Applications
+
+**Beyond technology:**
+- Operations Head at ISDC
+- Active IEEE Member
+- Bharatanatyam & Yakshagana Artist
+- Creative Thinker and Lifelong Learner
+
 
 **Beyond technology:**
 
