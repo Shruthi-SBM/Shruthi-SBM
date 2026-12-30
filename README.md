@@ -43,7 +43,7 @@
 
 <div align="center">
 
-# ♡ A LITTLE ABOUT ME ♡
+#  ✧ A LITTLE ABOUT ME ✧
 
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&pause=1200&color=8F7AAE&center=true&vCenter=true&width=600&lines=Curious+Mind.;Creative+Soul.;Technology+Enthusiast.;Always+Growing." />
 
@@ -277,7 +277,7 @@ An intelligent traffic management platform using YOLOv8 for vehicle detection an
 
 <div align="center">
 
-# ♡ ACHIEVEMENTS & RECOGNITION ♡
+# ✧ ACHIEVEMENTS & RECOGNITION ✧
 
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&pause=1100&color=8F7AAE&center=true&vCenter=true&width=600&lines=Every+Achievement+Tells+A+Story;Every+Milestone+Is+A+New+Beginning;Keep+Growing+Keep+Achieving"/>
 
@@ -439,7 +439,7 @@ Institute of Electrical and Electronics Engineers.
 
 <div align="center">
 
-# ♡ LET'S CONNECT ♡
+# ✧ LET'S CONNECT ✧
 
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&pause=1200&color=8F7AAE&center=true&vCenter=true&width=550&lines=Have+an+Idea%3F+Let's+Build+It.;Let's+Learn+and+Grow+Together.;Always+Open+to+New+Opportunities."/>
 
