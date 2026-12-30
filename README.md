@@ -1,67 +1,85 @@
 
-<!-- ========================================= -->
-<!-- SHRUTHI | PREMIUM GITHUB PROFILE README -->
-<!-- MIDNIGHT LUXURY THEME -->
-<!-- ========================================= -->
+<!-- ===================================================== -->
+<!-- SHRUTHI | OCEAN NEON FUTURISTIC GITHUB PROFILE -->
+<!-- ===================================================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:171614,30:806B52,65:A68B6B,100:171614&height=220&section=header&text=SHRUTHI&fontSize=65&fontColor=F7F1E8&fontAlignY=38&desc=Developer%20%7C%20Innovator%20%7C%20Creative%20Thinker&descSize=17&descAlignY=58&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:061A2B,35:087EAD,70:00A6A6,100:061A2B&height=250&section=header&text=SHRUTHI&fontSize=75&fontColor=E8FCFF&fontAlignY=38&desc=DEVELOPER%20%7C%20INNOVATOR%20%7C%20TECH%20ENTHUSIAST&descSize=14&descAlignY=58&animation=fadeIn"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2500&pause=800&color=E8D5B8&center=true&vCenter=true&width=750&lines=Information+Science+%26+Engineering+Student;Full+Stack+Developer;AI+%26+Machine+Learning+Enthusiast;Building+Ideas+Into+Reality;Always+Learning.+Always+Growing." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=1600&pause=500&color=00D9FF&center=true&vCenter=true&width=800&height=60&lines=HELLO%2C+WORLD!+I'M+SHRUTHI;FULL+STACK+DEVELOPER;AI+%26+MACHINE+LEARNING+ENTHUSIAST;BUILDING+THE+FUTURE+WITH+CODE;INNOVATE.+DEVELOP.+REPEAT."/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/ISE-2027-00D9FF?style=for-the-badge&labelColor=061A2B"/>
+<img src="https://img.shields.io/badge/CGPA-8.99-00A6A6?style=for-the-badge&labelColor=061A2B"/>
+<img src="https://img.shields.io/badge/LOCATION-INDIA-087EAD?style=for-the-badge&labelColor=061A2B"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/LOCATION-Mangaluru%2C%20India-806B52?style=for-the-badge&labelColor=171614"/>
-<img src="https://img.shields.io/badge/EDUCATION-BE%20ISE%20%7C%202027-A68B6B?style=for-the-badge&labelColor=171614"/>
-<img src="https://img.shields.io/badge/STATUS-Open%20To%20Learning-E8D5B8?style=for-the-badge&labelColor=171614"/>
+<img src="https://komarev.com/ghpvc/?username=Shruthi-SBM&label=PROFILE+VISITORS&color=00D9FF&style=for-the-badge"/>
 
 <br/><br/>
 
-<a href="https://github.com/Shruthi-SBM">
-<img src="https://komarev.com/ghpvc/?username=Shruthi-SBM&label=PROFILE+VIEWS&color=806B52&style=for-the-badge"/>
-</a>
+**「 Code is my canvas. Innovation is my language. 」**
 
 </div>
 
 ---
 
-<!-- ABOUT ME -->
+<div align="center">
+
+# ◈ SYSTEM INITIALIZED ◈
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2000&pause=600&color=00A6A6&center=true&vCenter=true&width=650&lines=Initializing+developer+profile...;Loading+skills+and+projects...;Exploring+new+technologies...;System+ready.+Let's+build+something!"/>
+
+</div>
+
+---
 
 <div align="center">
 
-## ✦ ABOUT ME ✦
+# 01 // ABOUT ME
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=171614&height=3&section=header&animation=twinkling"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:061A2B,50:087EAD,100:00A6A6&height=3"/>
 
 </div>
 
 <table>
 <tr>
-<td width="65%">
+<td width="65%" valign="top">
 
-### Hello, I'm Shruthi! 👋
+### Hey there! I'm Shruthi 👋
 
-I'm an **Information Science and Engineering undergraduate** passionate about technology, software development, and innovation.
+An Information Science and Engineering undergraduate passionate about building meaningful digital experiences.
 
-I enjoy transforming creative ideas into practical digital solutions through programming, full-stack development, and AI-powered applications.
+I love combining creativity, logic and technology to develop practical software solutions.
 
-- 🎓 BE Information Science & Engineering
-- 💻 Full Stack Development
-- 🤖 Artificial Intelligence & Machine Learning
-- 🚀 Building real-world applications
-- 👩‍💼 Operations Head – ISDC
-- 🌱 Continuously exploring new technologies
+**Currently exploring:**
 
-**My philosophy:** Learn something new, build something meaningful, and improve every day.
+- Full Stack Web Development
+- Artificial Intelligence & Machine Learning
+- Modern frontend architecture
+- Backend development and databases
+- Secure and scalable applications
+
+**Beyond technology:**
+
+- Operations Head at ISDC
+- Active IEEE Member
+- Bharatanatyam & Yakshagana artist
+- Creative thinker and lifelong learner
 
 </td>
-
 <td width="35%" align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shruthi-SBM&layout=donut&theme=transparent&hide_border=true&title_color=E8D5B8&text_color=F7F1E8&bg_color=171614"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shruthi-SBM&layout=donut&theme=transparent&hide_border=true&title_color=00D9FF&text_color=E8FCFF&bg_color=061A2B"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/STATUS-ALWAYS_LEARNING-00D9FF?style=for-the-badge&labelColor=061A2B"/>
 
 </td>
 </tr>
@@ -69,101 +87,191 @@ I enjoy transforming creative ideas into practical digital solutions through pro
 
 ---
 
-<!-- TECHNICAL SKILLS -->
-
 <div align="center">
 
-## ✦ TECHNICAL ARSENAL ✦
+# 02 // TECH STACK
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=1000&color=A68B6B&center=true&vCenter=true&width=500&lines=Technologies+I+work+with;Tools+for+building+great+things"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=1800&pause=500&color=00D9FF&center=true&vCenter=true&width=600&lines=Loading+technical+arsenal...;Multiple+technologies.+One+vision."/>
 
 </div>
 
-### ▸ Programming Languages
+### ▸ PROGRAMMING LANGUAGES
+
+<table>
+<tr>
+<td align="center">
+
+<img src="https://skillicons.dev/icons?i=c&theme=dark"/>
+
+**C**
+
+</td>
+<td align="center">
+
+<img src="https://skillicons.dev/icons?i=cpp&theme=dark"/>
+
+**C++**
+
+</td>
+<td align="center">
+
+<img src="https://skillicons.dev/icons?i=java&theme=dark"/>
+
+**Java**
+
+</td>
+<td align="center">
+
+<img src="https://skillicons.dev/icons?i=python&theme=dark"/>
+
+**Python**
+
+</td>
+<td align="center">
+
+<img src="https://skillicons.dev/icons?i=js&theme=dark"/>
+
+**JavaScript**
+
+</td>
+</tr>
+</table>
+
+### ▸ FRONTEND DEVELOPMENT
+
+<table>
+<tr>
+<td align="center">
+
+<img src="https://skillicons.dev/icons?i=html&theme=dark"/>
+
+**HTML5**
+
+</td>
+<td align="center">
+
+<img src="https://skillicons.dev/icons?i=css&theme=dark"/>
+
+**CSS3**
+
+</td>
+<td align="center">
+
+<img src="https://skillicons.dev/icons?i=react&theme=dark"/>
+
+**React**
+
+</td>
+<td align="center">
+
+<img src="https://skillicons.dev/icons?i=nextjs&theme=dark"/>
+
+**Next.js**
+
+</td>
+</tr>
+</table>
+
+### ▸ BACKEND & DATABASE
+
+<table>
+<tr>
+<td align="center">
+
+<img src="https://skillicons.dev/icons?i=nodejs&theme=dark"/>
+
+**Node.js**
+
+</td>
+<td align="center">
+
+<img src="https://skillicons.dev/icons?i=express&theme=dark"/>
+
+**Express.js**
+
+</td>
+<td align="center">
+
+<img src="https://skillicons.dev/icons?i=mongodb&theme=dark"/>
+
+**MongoDB**
+
+</td>
+<td align="center">
+
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark"/>
+
+**MySQL**
+
+</td>
+</tr>
+</table>
+
+### ▸ TOOLS & PLATFORMS
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js&theme=dark"/>
-
-</div>
-
-### ▸ Web Technologies & Frameworks
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express&theme=dark"/>
-
-</div>
-
-### ▸ Databases & Development Tools
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,aws&theme=dark"/>
-
-</div>
-
-### ▸ Skill Collection
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/C-171614?style=for-the-badge&logo=c&logoColor=E8D5B8"/>
-<img src="https://img.shields.io/badge/C++-171614?style=for-the-badge&logo=cplusplus&logoColor=E8D5B8"/>
-<img src="https://img.shields.io/badge/Java-171614?style=for-the-badge&logo=openjdk&logoColor=E8D5B8"/>
-<img src="https://img.shields.io/badge/Python-171614?style=for-the-badge&logo=python&logoColor=E8D5B8"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/React-171614?style=for-the-badge&logo=react&logoColor=E8D5B8"/>
-<img src="https://img.shields.io/badge/Next.js-171614?style=for-the-badge&logo=nextdotjs&logoColor=E8D5B8"/>
-<img src="https://img.shields.io/badge/Node.js-171614?style=for-the-badge&logo=nodedotjs&logoColor=E8D5B8"/>
-<img src="https://img.shields.io/badge/Express-171614?style=for-the-badge&logo=express&logoColor=E8D5B8"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/MySQL-171614?style=for-the-badge&logo=mysql&logoColor=E8D5B8"/>
-<img src="https://img.shields.io/badge/MongoDB-171614?style=for-the-badge&logo=mongodb&logoColor=E8D5B8"/>
-<img src="https://img.shields.io/badge/Git-171614?style=for-the-badge&logo=git&logoColor=E8D5B8"/>
-<img src="https://img.shields.io/badge/AWS-171614?style=for-the-badge&logo=amazonwebservices&logoColor=E8D5B8"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,aws,jupyter&theme=dark&perline=5"/>
 
 </div>
 
 ---
 
-<!-- PROJECTS -->
-
 <div align="center">
 
-## ✦ FEATURED PROJECTS ✦
+# 03 // PROJECT LAB
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=1000&color=A68B6B&center=true&vCenter=true&width=500&lines=Turning+ideas+into+applications;Innovation+through+technology"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=1800&pause=600&color=00D9FF&center=true&vCenter=true&width=650&lines=Accessing+project+database...;Innovation+in+every+application...;Building+solutions+for+real+problems."/>
 
 </div>
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### ◈ Anganwadi Management System
+<div align="center">
 
-<img src="https://img.shields.io/badge/FULL--STACK-806B52?style=flat-square"/>
+<img src="https://img.shields.io/badge/PROJECT_01-00D9FF?style=for-the-badge&labelColor=061A2B"/>
 
-A web application designed to manage beneficiary records, health, nutrition and Anganwadi centre information.
+### ◈ ANGanWADI MANAGEMENT
 
-**Technologies**
+<img src="https://img.shields.io/badge/FULL_STACK-087EAD?style=flat-square"/>
+
+</div>
+
+A full-stack application designed to manage:
+
+- Beneficiary records
+- Health and nutrition information
+- Anganwadi centre details
+- Database management and CRUD operations
+
+**TECH STACK**
 
 `React` `Node.js` `Express.js` `MySQL`
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### ◈ LeaveSync
+<div align="center">
 
-<img src="https://img.shields.io/badge/WEB_APPLICATION-806B52?style=flat-square"/>
+<img src="https://img.shields.io/badge/PROJECT_02-00D9FF?style=for-the-badge&labelColor=061A2B"/>
 
-Smart Employee Leave Management System with streamlined leave applications, tracking and approval workflows.
+### ◈ LEAVESYNC
 
-**Technologies**
+<img src="https://img.shields.io/badge/WEB_APPLICATION-087EAD?style=flat-square"/>
+
+</div>
+
+Smart Employee Leave Management System.
+
+- Employee leave applications
+- Admin approval workflows
+- Role-based access control
+- Secure JWT authentication
+- Leave tracking dashboards
+
+**TECH STACK**
 
 `Next.js` `React` `MongoDB` `JWT`
 
@@ -171,28 +279,50 @@ Smart Employee Leave Management System with streamlined leave applications, trac
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### ◈ SecurePay
+<div align="center">
 
-<img src="https://img.shields.io/badge/CYBERSECURITY-806B52?style=flat-square"/>
+<img src="https://img.shields.io/badge/PROJECT_03-00A6A6?style=for-the-badge&labelColor=061A2B"/>
 
-Secure UPI receipt verification platform for identifying fraudulent payment screenshots, with QR validation and GST invoice generation.
+### ◈ SECUREPAY
 
-**Technologies**
+<img src="https://img.shields.io/badge/CYBERSECURITY-087EAD?style=flat-square"/>
+
+</div>
+
+Secure UPI receipt verification platform.
+
+- Fraudulent payment screenshot detection
+- QR-based validation
+- GST invoice generation
+- Transaction verification APIs
+
+**TECH STACK**
 
 `Python` `Flask` `PostgreSQL` `RSA` `JWT`
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### ◈ AdaptiveFlow
+<div align="center">
 
-<img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-806B52?style=flat-square"/>
+<img src="https://img.shields.io/badge/PROJECT_04-00A6A6?style=for-the-badge&labelColor=061A2B"/>
 
-AI-powered smart traffic management platform for vehicle detection, traffic density analysis, adaptive signal optimization and emergency vehicle prioritization.
+### ◈ ADAPTIVEFLOW
 
-**Technologies**
+<img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-087EAD?style=flat-square"/>
+
+</div>
+
+AI-powered smart traffic management platform.
+
+- Real-time vehicle detection
+- Traffic density analysis
+- Adaptive signal optimization
+- Emergency vehicle prioritization
+
+**TECH STACK**
 
 `Next.js` `React` `TypeScript` `FastAPI` `YOLOv8`
 
@@ -202,35 +332,33 @@ AI-powered smart traffic management platform for vehicle detection, traffic dens
 
 ---
 
-<!-- GITHUB ANALYTICS -->
-
 <div align="center">
 
-## ✦ GITHUB ANALYTICS ✦
+# 04 // GITHUB COMMAND CENTER
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=1000&color=A68B6B&center=true&vCenter=true&width=450&lines=My+coding+journey;Every+contribution+matters"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=1800&pause=600&color=00D9FF&center=true&vCenter=true&width=600&lines=Analyzing+repository+activity...;Tracking+contributions...;Developer+statistics+loaded."/>
 
 <br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Shruthi-SBM&show_icons=true&hide_border=true&bg_color=171614&title_color=E8D5B8&icon_color=A68B6B&text_color=F7F1E8&ring_color=806B52&include_all_commits=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Shruthi-SBM&show_icons=true&hide_border=true&bg_color=061A2B&title_color=00D9FF&icon_color=00A6A6&text_color=E8FCFF&ring_color=00D9FF&include_all_commits=true"/>
 
-<img width="49%" src="https://streak-stats.demolab.com?user=Shruthi-SBM&hide_border=true&background=171614&ring=E8D5B8&fire=A68B6B&currStreakLabel=E8D5B8&sideLabels=F7F1E8&currStreakNum=F7F1E8&sideNums=F7F1E8&dates=806B52"/>
+<img width="49%" src="https://streak-stats.demolab.com?user=Shruthi-SBM&hide_border=true&background=061A2B&ring=00D9FF&fire=00A6A6&currStreakLabel=00D9FF&sideLabels=E8FCFF&currStreakNum=E8FCFF&sideNums=E8FCFF&dates=087EAD"/>
 
 <br/><br/>
 
-### Contribution Activity
+### ◈ CONTRIBUTION ACTIVITY ◈
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shruthi-SBM&bg_color=171614&color=E8D5B8&line=A68B6B&point=F7F1E8&area=true&hide_border=true&custom_title=My%20Contribution%20Journey"/>
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shruthi-SBM&bg_color=061A2B&color=E8FCFF&line=00D9FF&point=00A6A6&area=true&hide_border=true&custom_title=CONTRIBUTION%20MATRIX"/>
 
 </div>
 
 ---
 
-<!-- ACHIEVEMENTS -->
-
 <div align="center">
 
-## ✦ ACHIEVEMENTS & RECOGNITION ✦
+# 05 // ACHIEVEMENTS UNLOCKED
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2000&pause=600&color=00D9FF&center=true&vCenter=true&width=550&lines=Milestones+achieved...;Learning.+Competing.+Growing."/>
 
 </div>
 
@@ -238,18 +366,22 @@ AI-powered smart traffic management platform for vehicle detection, traffic dens
 <tr>
 <td align="center" width="50%">
 
-<img src="https://img.shields.io/badge/TECHVISION_2026-E8D5B8?style=for-the-badge&labelColor=171614"/>
+<img src="https://img.shields.io/badge/01-TECHVISION_2026-00D9FF?style=for-the-badge&labelColor=061A2B"/>
 
-**3rd Place – Department**
+### 3rd Place
 
-**4th Place – College**
+Department Level
+
+### 4th Place
+
+College Level
 
 </td>
 <td align="center" width="50%">
 
-<img src="https://img.shields.io/badge/NPTEL_IIT_MADRAS-E8D5B8?style=for-the-badge&labelColor=171614"/>
+<img src="https://img.shields.io/badge/02-NPTEL_IIT_MADRAS-00D9FF?style=for-the-badge&labelColor=061A2B"/>
 
-**Elite Certification**
+### ELITE CERTIFICATE
 
 Introduction to Large Language Models
 
@@ -259,20 +391,22 @@ Introduction to Large Language Models
 <tr>
 <td align="center">
 
-<img src="https://img.shields.io/badge/TECHKRITI_IIT_KANPUR-E8D5B8?style=for-the-badge&labelColor=171614"/>
+<img src="https://img.shields.io/badge/03-TECHKRITI-00A6A6?style=for-the-badge&labelColor=061A2B"/>
 
-**Manoeuvre**
+### IIT KANPUR
 
-Presented a Pick-and-Place Automation Robot
+Manoeuvre
+
+Presented a Pick-and-Place Automation Robot.
 
 </td>
 <td align="center">
 
-<img src="https://img.shields.io/badge/KALARATHNA_AWARD-E8D5B8?style=for-the-badge&labelColor=171614"/>
+<img src="https://img.shields.io/badge/04-KALARATHNA-00A6A6?style=for-the-badge&labelColor=061A2B"/>
 
-**Cultural Excellence**
+### CULTURAL EXCELLENCE
 
-Yakshagana & Bharatanatyam
+Award for Yakshagana and Bharatanatyam.
 
 </td>
 </tr>
@@ -280,34 +414,32 @@ Yakshagana & Bharatanatyam
 
 ---
 
-<!-- LEADERSHIP -->
-
 <div align="center">
 
-## ✦ LEADERSHIP & COMMUNITY ✦
+# 06 // LEADERSHIP & COMMUNITY
 
 </div>
 
 <table>
 <tr>
-<td width="50%" align="center">
+<td align="center" width="50%">
 
-<img src="https://img.shields.io/badge/ISDC-806B52?style=for-the-badge&labelColor=171614"/>
+<img src="https://img.shields.io/badge/ISDC-00D9FF?style=for-the-badge&labelColor=061A2B"/>
 
-### Operations Head
+### OPERATIONS HEAD
 
-**Innovative Student Developer Community**
+Innovative Student Developer Community
 
 Coordinating technical events, workshops and student activities while leading the operations team.
 
 </td>
-<td width="50%" align="center">
+<td align="center" width="50%">
 
-<img src="https://img.shields.io/badge/IEEE-A68B6B?style=for-the-badge&labelColor=171614"/>
+<img src="https://img.shields.io/badge/IEEE-00A6A6?style=for-the-badge&labelColor=061A2B"/>
 
-### Active Member
+### ACTIVE MEMBER
 
-**Institute of Electrical and Electronics Engineers**
+Institute of Electrical and Electronics Engineers
 
 Participating in professional and technical community activities.
 
@@ -317,71 +449,75 @@ Participating in professional and technical community activities.
 
 ---
 
-<!-- EDUCATION -->
-
 <div align="center">
 
-## ✦ EDUCATION ✦
+# 07 // EDUCATION DATABASE
 
-<img src="https://img.shields.io/badge/2023--2027-BE_INFORMATION_SCIENCE_&_ENGINEERING-806B52?style=for-the-badge&labelColor=171614"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2200&pause=600&color=00D9FF&center=true&vCenter=true&width=500&lines=Academic+profile+loaded...;Knowledge+is+the+real+power."/>
 
-### Sahyadri College of Engineering & Management
+<br/>
+
+<img src="https://img.shields.io/badge/2023--2027-BACHELOR_OF_ENGINEERING-00D9FF?style=for-the-badge&labelColor=061A2B"/>
+
+### SAHYADRI COLLEGE OF ENGINEERING & MANAGEMENT
+
+**Information Science and Engineering**
 
 Mangaluru, Karnataka
 
-<img src="https://img.shields.io/badge/CGPA-8.99-171614?style=for-the-badge&labelColor=E8D5B8"/>
+<br/>
+
+<img src="https://img.shields.io/badge/CGPA-8.99-061A2B?style=for-the-badge&labelColor=00D9FF"/>
 
 </div>
 
 ---
 
-<!-- BEYOND CODE -->
-
 <div align="center">
 
-## ✦ BEYOND THE CODE ✦
+# 08 // BEYOND THE TERMINAL
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2500&pause=1000&color=A68B6B&center=true&vCenter=true&width=500&lines=Creativity+doesn't+end+with+code;Art+and+technology+go+hand+in+hand"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2200&pause=700&color=00A6A6&center=true&vCenter=true&width=600&lines;Creativity+meets+technology...;Art+is+another+form+of+expression."/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/BHARATANATYAM-171614?style=for-the-badge&labelColor=A68B6B"/>
-<img src="https://img.shields.io/badge/YAKSHAGANA-171614?style=for-the-badge&labelColor=A68B6B"/>
+<img src="https://img.shields.io/badge/BHARATANATYAM-061A2B?style=for-the-badge&labelColor=087EAD"/>
+<img src="https://img.shields.io/badge/YAKSHAGANA-061A2B?style=for-the-badge&labelColor=00A6A6"/>
 
-<img src="https://img.shields.io/badge/SINGING-171614?style=for-the-badge&labelColor=806B52"/>
-<img src="https://img.shields.io/badge/DRAWING-171614?style=for-the-badge&labelColor=806B52"/>
-<img src="https://img.shields.io/badge/READING-171614?style=for-the-badge&labelColor=806B52"/>
+<br/><br/>
+
+<img src="https://img.shields.io/badge/SINGING-061A2B?style=for-the-badge&labelColor=087EAD"/>
+<img src="https://img.shields.io/badge/DRAWING-061A2B?style=for-the-badge&labelColor=00A6A6"/>
+<img src="https://img.shields.io/badge/READING-061A2B?style=for-the-badge&labelColor=087EAD"/>
 
 </div>
 
 ---
 
-<!-- CONNECT -->
-
 <div align="center">
 
-## ✦ LET'S CONNECT ✦
+# 09 // ESTABLISH CONNECTION
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=1000&color=E8D5B8&center=true&vCenter=true&width=450&lines=Have+an+idea%3F+Let's+collaborate!;Always+happy+to+connect."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2000&pause=700&color=00D9FF&center=true&vCenter=true&width=650&lines=Have+an+interesting+idea%3F;Let's+collaborate+and+create!;Connect.+Innovate.+Build."/>
 
-<br/>
+<br/><br/>
 
 <a href="mailto:shruthibhatmsb@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-171614?style=for-the-badge&logo=gmail&logoColor=E8D5B8"/>
+<img src="https://img.shields.io/badge/EMAIL-00D9FF?style=for-the-badge&logo=gmail&logoColor=061A2B"/>
 </a>
 
 <a href="https://github.com/Shruthi-SBM">
-<img src="https://img.shields.io/badge/GITHUB-171614?style=for-the-badge&logo=github&logoColor=E8D5B8"/>
+<img src="https://img.shields.io/badge/GITHUB-00A6A6?style=for-the-badge&logo=github&logoColor=061A2B"/>
 </a>
 
 <br/><br/>
 
-**Let's build something extraordinary together.**
+**OPEN TO LEARNING · BUILDING · COLLABORATING**
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171614,30:806B52,65:A68B6B,100:171614&height=130&section=footer&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:061A2B,35:087EAD,70:00A6A6,100:061A2B&height=180&section=footer&text=KEEP%20BUILDING.&fontSize=35&fontColor=E8FCFF&animation=fadeIn"/>
 
-<sub>© 2026 Shruthi | Crafted with passion, creativity & code.</sub>
+<sub>© 2026 SHRUTHI | ENGINEERED WITH CREATIVITY & CODE</sub>
 
 </div>
