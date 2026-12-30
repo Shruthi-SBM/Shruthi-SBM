@@ -173,7 +173,7 @@ My journey revolves around exploring new technologies, developing full-stack app
 
 <img src="https://img.shields.io/badge/PROJECT_01-8F7AAE?style=for-the-badge&labelColor=211B29"/>
 
-### 🌸 Anganwadi Management System
+### ◈ Anganwadi Management System
 
 </div>
 
@@ -198,7 +198,7 @@ A full-stack application designed to efficiently manage Anganwadi centers, benef
 
 <img src="https://img.shields.io/badge/PROJECT_02-CABBDD?style=for-the-badge&labelColor=211B29"/>
 
-### 💜 LeaveSync
+### ◈ LeaveSync
 
 **Smart Employee Leave Management System**
 
@@ -226,7 +226,7 @@ A web-based platform that simplifies employee leave applications, tracking and a
 
 <img src="https://img.shields.io/badge/PROJECT_03-8F7AAE?style=for-the-badge&labelColor=211B29"/>
 
-### 🔐 SecurePay
+### ◈ SecurePay
 
 **Secure UPI Receipt Verification**
 
@@ -251,7 +251,7 @@ A platform designed to detect fraudulent UPI payment screenshots and improve dig
 
 <img src="https://img.shields.io/badge/PROJECT_04-CABBDD?style=for-the-badge&labelColor=211B29"/>
 
-### 🚦 AdaptiveFlow
+### ◈ AdaptiveFlow
 
 **AI-Based Smart Traffic Management**
 
