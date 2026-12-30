@@ -1,6 +1,6 @@
 
 <!-- ====================================================== -->
-<!-- SHRUTHI | OCEAN NEON FUTURISTIC DEVELOPER PROFILE -->
+<!-- SHRUTHI | OCEAN NEON FUTURISTIC GITHUB PROFILE -->
 <!-- ====================================================== -->
 
 <div align="center">
@@ -366,10 +366,6 @@ AI-powered smart traffic management platform.
 
 <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shruthi-SBM&bg_color=061A2B&color=E8FCFF&line=00D9FF&point=00A6A6&area=true&hide_border=true&custom_title=CONTRIBUTION%20MATRIX"/>
 
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Shruthi-SBM&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1"/>
-
 </div>
 
 ---
@@ -484,11 +480,13 @@ Participating in professional and technical community activities.
 
 # 07 // EDUCATION DATABASE
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2200&pause=600&color=00D9FF&center=true&vCenter=true&width=500&lines;Academic+profile+loaded...;Knowledge+is+the+real+power."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2200&pause=600&color=00D9FF&center=true&vCenter=true&width=500&lines=Academic+profile+loaded...;Knowledge+is+the+real+power."/>
 
-<br/>
+<br/><br/>
 
 <img src="https://img.shields.io/badge/2023--2027-BACHELOR_OF_ENGINEERING-00D9FF?style=for-the-badge&labelColor=061A2B"/>
+
+<br/><br/>
 
 ### SAHYADRI COLLEGE OF ENGINEERING & MANAGEMENT
 
@@ -496,7 +494,7 @@ Participating in professional and technical community activities.
 
 Mangaluru, Karnataka
 
-<br/>
+<br/><br/>
 
 <img src="https://img.shields.io/badge/CGPA-8.99-061A2B?style=for-the-badge&labelColor=00D9FF"/>
 
@@ -510,9 +508,9 @@ Mangaluru, Karnataka
 
 # 08 // BEYOND THE TERMINAL
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2200&pause=700&color=00A6A6&center=true&vCenter=true&width=600&lines;Creativity+meets+technology...;Art+is+another+form+of+expression."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2200&pause=700&color=00A6A6&center=true&vCenter=true&width=600&lines=Creativity+meets+technology...;Art+is+another+form+of+expression."/>
 
-<br/>
+<br/><br/>
 
 <img src="https://img.shields.io/badge/BHARATANATYAM-061A2B?style=for-the-badge&labelColor=087EAD"/>
 <img src="https://img.shields.io/badge/YAKSHAGANA-061A2B?style=for-the-badge&labelColor=00A6A6"/>
@@ -533,20 +531,16 @@ Mangaluru, Karnataka
 
 # 09 // ESTABLISH CONNECTION
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2000&pause=700&color=00D9FF&center=true&vCenter=true&width=650&lines;Have+an+interesting+idea%3F;Let's+collaborate+and+create!;Connect.+Innovate.+Build."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2000&pause=700&color=00D9FF&center=true&vCenter=true&width=650&lines=Have+an+interesting+idea%3F;Let's+collaborate+and+create!;Connect.+Innovate.+Build."/>
 
 <br/><br/>
 
 <a href="mailto:shruthibhatmsb@gmail.com">
-
 <img src="https://img.shields.io/badge/EMAIL-00D9FF?style=for-the-badge&logo=gmail&logoColor=061A2B"/>
-
 </a>
 
 <a href="https://github.com/Shruthi-SBM">
-
 <img src="https://img.shields.io/badge/GITHUB-00A6A6?style=for-the-badge&logo=github&logoColor=061A2B"/>
-
 </a>
 
 <br/><br/>
@@ -560,4 +554,3 @@ Mangaluru, Karnataka
 <sub>© 2026 SHRUTHI | ENGINEERED WITH CREATIVITY & CODE</sub>
 
 </div>
-
